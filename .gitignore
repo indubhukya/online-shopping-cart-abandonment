@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.sqlite
